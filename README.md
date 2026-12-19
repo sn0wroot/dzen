@@ -6,7 +6,7 @@
 
 Современный сайт студии с услугами, подбором ухода и записью.
 
-[Открыть сайт](https://ikrut0nardo.github.io/dzen/)
+[Открыть сайт](https://sn0wroot.github.io/dzen/)
 
 </div>
 
@@ -30,7 +30,7 @@ DZEN — одностраничный сайт парикмахерской ст
 
 Сайт опубликован на **GitHub Pages** и доступен по адресу:
 
-**[ikrut0nardo.github.io/dzen](https://ikrut0nardo.github.io/dzen/)**
+**[sn0wroot.github.io/dzen](https://sn0wroot.github.io/dzen/)**
 
 Исходная страница проекта — [`index.html`](index.html).
 
