@@ -1,6 +1,6 @@
 # DZEN booking backend
 
-The GitHub Pages site stays static. The Cloudflare Worker exposes the booking and administrator APIs, and Cloudflare D1 stores the schedule, services, and appointments. Administration is through the website at `https://ikrut0nardo.github.io/dzen/admin.html`; the Telegram administrator menu and webhook have been removed.
+The GitHub Pages site stays static. The Cloudflare Worker exposes the booking and administrator APIs, and Cloudflare D1 stores the schedule, services, and appointments. Administration is through the website at `https://sn0wroot.github.io/dzen/admin.html`; the Telegram administrator menu and webhook have been removed.
 
 ## What it does
 
