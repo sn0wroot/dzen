@@ -9,7 +9,7 @@ database_id = "45033d93-52fc-47f4-902b-0d1921b21695"
 migrations_dir = "migrations"
 
 [vars]
-SITE_ORIGIN = "https://ikrut0nardo.github.io"
+SITE_ORIGIN = "https://sn0wroot.github.io"
 
 [triggers]
 crons = ["*/15 * * * *"]
